@@ -1,0 +1,145 @@
+/* CustomNavbar.css - สไตล์ Navbar */
+
+/* สไตล์ Navbar หลัก */
+.custom-navbar {
+  background: linear-gradient(135deg, #007bff 0%, #0056b3 100%);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+  padding: 0.75rem 0;
+  z-index: 1000;
+}
+
+/* สไตล์โลโก้ */
+.logo-brand {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #ffffff !important;
+  letter-spacing: 1px;
+}
+
+.logo-brand strong {
+  color: #ffc107;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* สไตล์ลิงก์เมนู */
+.custom-navbar .nav-link {
+  color: #ffffff !important;
+  margin: 0 0.5rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.custom-navbar .nav-link:hover {
+  color: #ffc107 !important;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.custom-navbar .nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: #ffc107;
+  transition: width 0.3s ease;
+}
+
+.custom-navbar .nav-link:hover::after {
+  width: 100%;
+}
+
+/* สไตล์ฟอร์มค้นหา */
+.search-form {
+  width: 100%;
+  max-width: 400px;
+}
+
+.search-input-group {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  border-radius: 25px;
+  overflow: hidden;
+}
+
+.search-input-group .form-control {
+  border: none;
+  padding: 0.75rem 1rem;
+  font-size: 0.9rem;
+  background-color: #ffffff;
+}
+
+.search-input-group .form-control:focus {
+  box-shadow: none;
+  background-color: #ffffff;
+  border-color: none;
+}
+
+.search-input-group .input-group-text {
+  background-color: #ffffff;
+  border: none;
+  color: #007bff;
+  padding: 0.75rem 1rem;
+}
+
+/* สไตล์ไอคอน Flag */
+.flag-icon {
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.flag-icon:hover {
+  transform: scale(1.2);
+}
+
+/* สไตล์ปุ่มเมนูสำหรับจอมือถือ */
+.custom-navbar .navbar-toggler {
+  border: none;
+  padding: 0.25rem 0.75rem;
+}
+
+.custom-navbar .navbar-toggler:focus {
+  box-shadow: 0 0 0 0.25rem rgba(255, 255, 255, 0.25);
+}
+
+.custom-navbar .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(255,255,255,.55)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+/* Responsive Design */
+@media (max-width: 991px) {
+  .search-form {
+    max-width: 100%;
+    margin-top: 1rem !important;
+    margin-bottom: 1rem !important;
+  }
+
+  .custom-navbar .nav-link {
+    padding: 0.5rem 0;
+    margin: 0;
+  }
+
+  .custom-navbar .nav-link::after {
+    display: none;
+  }
+
+  .flag-icon {
+    margin-top: 1rem;
+  }
+}
+
+@media (max-width: 575px) {
+  .logo-brand {
+    font-size: 1.2rem;
+  }
+
+  .search-input-group .form-control {
+    font-size: 0.85rem;
+    padding: 0.5rem 0.75rem;
+  }
+
+  .search-input-group .input-group-text {
+    padding: 0.5rem 0.75rem;
+  }
+}
